@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Marco's Darts Training Coach",
+  "description": "A mobile-first web app to guide dart players through Marco's daily 2-3 hour training plan with step-by-step instructions, countdown timers, and progress tracking. Designed to be simple, motivating, and fully usable offline.",
+  "requestFramePermissions": []
+}

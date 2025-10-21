@@ -1,0 +1,21 @@
+{
+  "name": "Marco's Darts Training Coach",
+  "short_name": "Darts Coach",
+  "description": "Dein täglicher Begleiter für das Dart-Training, um deine Performance zu steigern.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#C80000",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marco's Darts Training Coach</title>
+
+    <!-- PWA Manifest Link -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Theme Color for Browser UI -->
+    <meta name="theme-color" content="#C80000">
+
+    <!-- Apple-specific PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Darts Coach">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        /* Apply smooth font rendering globally for better sharpness */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      /* Custom animation for a subtle pulse */
+      @keyframes pulse-slow {
+        0%, 100% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(200, 0, 0, 0.7);
+        }
+        50% {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px 10px rgba(200, 0, 0, 0);
+        }
+      }
+      .animate-pulse-slow {
+        animation: pulse-slow 2.5s infinite;
+      }
+
+      /* --- General Purpose Animations --- */
+
+      /* Fade in animation (was missing) */
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.6s ease-in-out both;
+        /* Promote to its own rendering layer to prevent blurry text */
+        backface-visibility: hidden;
+        transform: translateZ(0);
+      }
+
+      /* Slide in from right animation */
+      @keyframes slide-in-from-right {
+        0% {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        100% {
+            transform: translateX(0);
+            opacity: 1;
+        }
+      }
+      .animate-slide-in-from-right {
+        animation: slide-in-from-right 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+        /* Promote to its own rendering layer to prevent blurry text */
+        backface-visibility: hidden;
+        transform: translateZ(0);
+      }
+      
+      /* Fade in while moving up (staggered) */
+      @keyframes fade-in-up-stagger {
+        0% {
+            transform: translateY(20px);
+            opacity: 0;
+        }
+        100% {
+            transform: translateY(0);
+            opacity: 1;
+        }
+      }
+      .animate-fade-in-up-stagger {
+        /* We apply this class and set delay inline */
+        opacity: 0; /* Animation starts from opacity 0 */
+        animation: fade-in-up-stagger 0.5s forwards;
+        /* Promote to its own rendering layer to prevent blurry text */
+        backface-visibility: hidden;
+        transform: translateZ(0);
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gradient-to-br from-gray-900 to-black">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
